@@ -1,0 +1,26 @@
+# Core dependencies
+pandas>=1.5.0
+numpy>=1.23.0
+yfinance>=0.2.0
+pandas-datareader>=0.10.0
+
+# Machine Learning
+scikit-learn>=1.2.0
+xgboost>=1.7.0
+
+# Visualization
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# Experiment Tracking
+wandb>=0.13.0
+
+# Document Generation
+python-docx>=0.8.11
+
+# Configuration
+python-dotenv>=0.21.0
+pyyaml>=6.0
+
+# Utilities
+tqdm>=4.64.0

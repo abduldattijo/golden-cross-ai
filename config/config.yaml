@@ -1,0 +1,30 @@
+data:
+  ticker: SPY
+  start_date: '2015-01-01'
+  end_date: '2024-12-01'
+  train_split: 0.7
+
+strategy:
+  sma_short: 50
+  sma_long: 200
+
+ml_filter:
+  n_estimators: 100
+  max_depth: 5
+  min_samples_split: 20
+  confidence_threshold: 0.55
+  features:
+    - rsi
+    - atr
+    - bb_width
+    - volume_ratio
+    - returns_volatility
+
+backtest:
+  initial_capital: 100000
+  commission: 0.001
+  slippage: 0.0005
+
+wandb:
+  project: golden-cross-ai
+  enabled: true
